@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:09:57.934Z",
+  "generated_at": "2026-11-30T08:29:07.736Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1564,6 +1564,19 @@
       "last_pushed_at": "2026-11-28T08:09:54.283Z",
       "language": "python",
       "lines": 35
+    },
+    "lab:11": {
+      "kind": "lab",
+      "id": "11",
+      "title": "Data Preprocessing: Handling Missing Values",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/labs/11",
+      "path": "labs/0011-data-preprocessing-handling-missing-values",
+      "first_solved_at": "2026-11-30T08:29:05.698Z",
+      "last_pushed_at": "2026-11-30T08:29:05.698Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
