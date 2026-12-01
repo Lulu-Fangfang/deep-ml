@@ -7,16 +7,15 @@ def find_best_split(X: np.ndarray, y: np.ndarray) -> Tuple[int, float]:
     # ✏️ TODO: implement
     n, d = X.shape
     if n == 0 or d == 0:
-        raise ValueError("X 存在0尺寸维度")
-
+        raise ValueError("存在0维空间")
     def weighted_gini(labels):
         size = len(labels)
         if size == 0:
             return Fraction(0)
+
         ones = int(np.count_nonzero(labels == 1))
         zeros = size - ones
-        return Fraction(2 * ones * zeros, n * size)
-
+        return Fraction(2 * zeros * ones , n * size)
     best_score = None
     best_feature = 0
     best_threshold = 0.0
@@ -26,10 +25,8 @@ def find_best_split(X: np.ndarray, y: np.ndarray) -> Tuple[int, float]:
         for threshold in np.unique(column):
             left = column <= threshold
             score = weighted_gini(y[left]) + weighted_gini(y[~left])
-
             if best_score is None or score < best_score:
                 best_score = score
-                best_feature = j 
-                best_threshold = float(threshold)
+                best_feature = j
+                best_threshold = threshold
     return best_feature, best_threshold
-
