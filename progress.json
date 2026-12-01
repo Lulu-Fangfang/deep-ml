@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:43:39.861Z",
+  "generated_at": "2026-12-01T02:22:05.372Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1670,9 +1670,9 @@
       "url": "https://www.deep-ml.com/problems/801",
       "path": "problems/0801-polynomial-regression-fit",
       "first_solved_at": "2026-12-01T01:43:39.914Z",
-      "last_pushed_at": "2026-12-01T01:43:39.914Z",
+      "last_pushed_at": "2026-12-01T02:22:04.208Z",
       "language": "python",
-      "lines": 20
+      "lines": 23
     }
   }
 }

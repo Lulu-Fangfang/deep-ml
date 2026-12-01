@@ -15,6 +15,9 @@ def fit_polynomial(x, y, degree):
     x = np.asarray(x, dtype=float)
     y = np.asarray(y, dtype=float)
 
-    A = np.vander(x, N = degree + 1, increasing = True)
+    A = np.array(
+        [[xi ** k for k in range(degree + 1)] for xi in x],
+        dtype = float
+    )
     coefficients = np.linalg.solve(A.T @ A, A.T @ y)
     return coefficients
