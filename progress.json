@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:46:04.936Z",
+  "generated_at": "2026-12-01T03:06:17.126Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1683,9 +1683,9 @@
       "url": "https://www.deep-ml.com/problems/800",
       "path": "problems/0800-learning-curve-generator-for-bias-variance-diagnosis",
       "first_solved_at": "2026-12-01T02:46:03.876Z",
-      "last_pushed_at": "2026-12-01T02:46:03.876Z",
+      "last_pushed_at": "2026-12-01T03:06:16.902Z",
       "language": "python",
-      "lines": 48
+      "lines": 51
     }
   }
 }
