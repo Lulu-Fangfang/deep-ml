@@ -15,12 +15,12 @@ def bias_variance_decomp(predictions, y_true):
     y_true = np.asarray(y_true, dtype = float).ravel()
 
     mean_prediction = np.mean(predictions, axis = 0)
-    s_bias = (mean_prediction - y_true) ** 2
-    variance = np.mean((predictions - mean_prediction) ** 2, axis = 0)
-    mse = np.mean((predictions - y_true) ** 2, axis = 0)
+    bia_s = (mean_prediction - y_true) ** 2
 
+    variance = np.mean((predictions - mean_prediction)**2, axis = 0)
+    mse = np.mean((predictions - y_true) ** 2, axis = 0)
     return {
-        "bias_squared": float(np.mean(s_bias)),
+        "bias_squared": float(np.mean(bia_s)),
         "variance": float(np.mean(variance)),
         "mse": float(np.mean(mse))
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:48:01.907Z",
+  "generated_at": "2026-12-01T03:53:46.313Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1696,7 +1696,7 @@
       "url": "https://www.deep-ml.com/problems/804",
       "path": "problems/0804-bias-variance-decomposition-from-bootstrap",
       "first_solved_at": "2026-12-01T03:48:01.762Z",
-      "last_pushed_at": "2026-12-01T03:48:01.762Z",
+      "last_pushed_at": "2026-12-01T03:53:46.045Z",
       "language": "python",
       "lines": 31
     }
