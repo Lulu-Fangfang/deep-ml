@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:46:41.376Z",
+  "generated_at": "2026-12-01T01:09:39.645Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1623,6 +1623,17 @@
       "path": "math/0042-margins-and-soft-margin-svms",
       "first_solved_at": "2026-12-01T00:46:41.405Z",
       "last_pushed_at": "2026-12-01T00:46:41.405Z"
+    },
+    "math:44": {
+      "kind": "math",
+      "id": "44",
+      "title": "Class Imbalance and Proper Scoring",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/44",
+      "path": "math/0044-class-imbalance-and-proper-scoring",
+      "first_solved_at": "2026-12-01T01:09:39.638Z",
+      "last_pushed_at": "2026-12-01T01:09:39.638Z"
     }
   }
 }
