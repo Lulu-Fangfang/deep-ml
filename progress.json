@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:09:39.645Z",
+  "generated_at": "2026-12-01T01:18:02.841Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1634,6 +1634,19 @@
       "path": "math/0044-class-imbalance-and-proper-scoring",
       "first_solved_at": "2026-12-01T01:09:39.638Z",
       "last_pushed_at": "2026-12-01T01:09:39.638Z"
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-12-01T01:18:02.837Z",
+      "last_pushed_at": "2026-12-01T01:18:02.837Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
