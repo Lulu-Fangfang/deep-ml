@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:42:09.779Z",
+  "generated_at": "2026-12-01T09:08:55.879Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1735,9 +1735,9 @@
       "url": "https://www.deep-ml.com/problems/138",
       "path": "problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree",
       "first_solved_at": "2026-12-01T08:42:07.981Z",
-      "last_pushed_at": "2026-12-01T08:42:07.981Z",
+      "last_pushed_at": "2026-12-01T09:08:54.699Z",
       "language": "python",
-      "lines": 34
+      "lines": 36
     }
   }
 }
