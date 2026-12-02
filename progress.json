@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:55:35.668Z",
+  "generated_at": "2026-12-02T03:18:41.427Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1761,9 +1761,9 @@
       "url": "https://www.deep-ml.com/problems/140",
       "path": "problems/0140-bernoulli-naive-bayes-classifier",
       "first_solved_at": "2026-12-02T02:55:33.631Z",
-      "last_pushed_at": "2026-12-02T02:55:33.631Z",
+      "last_pushed_at": "2026-12-02T03:18:39.443Z",
       "language": "python",
-      "lines": 30
+      "lines": 33
     }
   }
 }
