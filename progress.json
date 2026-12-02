@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:08:16.437Z",
+  "generated_at": "2026-12-02T08:57:38.844Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1777,6 +1777,19 @@
       "last_pushed_at": "2026-12-02T03:47:54.120Z",
       "language": "python",
       "lines": 39
+    },
+    "lab:26": {
+      "kind": "lab",
+      "id": "26",
+      "title": "Build a Tree for a Random Forest",
+      "difficulty": "hard",
+      "category": "Ensembles",
+      "url": "https://www.deep-ml.com/labs/26",
+      "path": "labs/0026-build-a-tree-for-a-random-forest",
+      "first_solved_at": "2026-12-02T08:57:34.533Z",
+      "last_pushed_at": "2026-12-02T08:57:34.533Z",
+      "language": "python",
+      "lines": 150
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**143** solved · 96 problems · 6 labs · 41 math · 0 intuition
+**144** solved · 96 problems · 7 labs · 41 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -119,6 +119,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-10-09 | [solution](labs/0018-train-a-linear-regression-model) |
 | [Data Preprocessing: Handling Missing Values](https://www.deep-ml.com/labs/11) | medium | 2026-11-30 | [solution](labs/0011-data-preprocessing-handling-missing-values) |
 | [Numpy: Design Your Own Dimensionality Reduction](https://www.deep-ml.com/labs/14) | medium | 2026-10-10 | [solution](labs/0014-numpy-design-your-own-dimensionality-reduction) |
+| [Build a Tree for a Random Forest](https://www.deep-ml.com/labs/26) | hard | 2026-12-02 | [solution](labs/0026-build-a-tree-for-a-random-forest) |
 
 ## Math
 
