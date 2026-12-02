@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:47:56.257Z",
+  "generated_at": "2026-12-02T06:08:16.437Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -951,7 +951,7 @@
       "url": "https://www.deep-ml.com/problems/337",
       "path": "problems/0337-maximum-likelihood-estimation-for-gaussian-distribution",
       "first_solved_at": "2026-10-08T03:32:29.872Z",
-      "last_pushed_at": "2026-10-08T03:32:29.872Z",
+      "last_pushed_at": "2026-12-02T06:08:14.161Z",
       "language": "python",
       "lines": 16
     },

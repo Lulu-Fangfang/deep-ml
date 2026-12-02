@@ -10,7 +10,7 @@ def gaussian_mle(data: np.ndarray) -> tuple:
     Returns:
         Tuple of (mean_mle, variance_mle)
     """
-    data_mean = np.sum(data) / len(data)
-    data_var_mean = np.sum((data - data_mean)**2) / len(data)
-
-    return data_mean, data_var_mean
+    # Your code here
+    mean = np.mean(data)
+    variance = np.var(data, ddof=0)
+    return mean, variance
