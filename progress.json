@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:18:41.427Z",
+  "generated_at": "2026-12-02T03:47:56.257Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1764,6 +1764,19 @@
       "last_pushed_at": "2026-12-02T03:18:39.443Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:261": {
+      "kind": "problem",
+      "id": "261",
+      "title": "Gaussian Naive Bayes Classifier",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/261",
+      "path": "problems/0261-gaussian-naive-bayes-classifier",
+      "first_solved_at": "2026-12-02T03:47:54.120Z",
+      "last_pushed_at": "2026-12-02T03:47:54.120Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
