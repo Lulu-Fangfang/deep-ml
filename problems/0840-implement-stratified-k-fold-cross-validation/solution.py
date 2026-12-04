@@ -31,8 +31,7 @@ def stratified_kfold_indices(y, n_splits):
         test_set = set(test_indices)
 
         train_indices = [i for i in range(y.size) if i not in test_set]
-
-        result.append([train_indices, test_indices])
+        result.append([train_indices,test_indices])
 
     return result
     
