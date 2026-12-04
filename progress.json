@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:06:41.547Z",
+  "generated_at": "2026-12-04T01:30:27.828Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1814,6 +1814,19 @@
       "path": "problems/0353-reconstruction-error-from-pca",
       "first_solved_at": "2026-12-04T01:06:40.384Z",
       "last_pushed_at": "2026-12-04T01:06:40.384Z",
+      "language": "python",
+      "lines": 37
+    },
+    "problem:840": {
+      "kind": "problem",
+      "id": "840",
+      "title": "Implement Stratified K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/840",
+      "path": "problems/0840-implement-stratified-k-fold-cross-validation",
+      "first_solved_at": "2026-12-04T01:30:26.684Z",
+      "last_pushed_at": "2026-12-04T01:30:26.684Z",
       "language": "python",
       "lines": 37
     }
