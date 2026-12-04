@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:22:33.139Z",
+  "generated_at": "2026-12-04T09:17:38.835Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1855,6 +1855,19 @@
       "last_pushed_at": "2026-12-04T08:22:31.122Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:283": {
+      "kind": "problem",
+      "id": "283",
+      "title": "Implement Hinge Loss for SVM",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/283",
+      "path": "problems/0283-implement-hinge-loss-for-svm",
+      "first_solved_at": "2026-12-04T09:17:37.131Z",
+      "last_pushed_at": "2026-12-04T09:17:37.131Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
