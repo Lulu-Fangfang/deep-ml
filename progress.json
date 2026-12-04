@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:23:16.466Z",
+  "generated_at": "2026-12-04T01:06:41.547Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1803,6 +1803,19 @@
       "last_pushed_at": "2026-12-03T11:23:13.067Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:353": {
+      "kind": "problem",
+      "id": "353",
+      "title": "Reconstruction Error from PCA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/353",
+      "path": "problems/0353-reconstruction-error-from-pca",
+      "first_solved_at": "2026-12-04T01:06:40.384Z",
+      "last_pushed_at": "2026-12-04T01:06:40.384Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
