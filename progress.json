@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:54:52.071Z",
+  "generated_at": "2026-12-04T08:07:34.284Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1839,9 +1839,9 @@
       "url": "https://www.deep-ml.com/problems/288",
       "path": "problems/0288-implement-grid-search",
       "first_solved_at": "2026-12-04T07:54:50.031Z",
-      "last_pushed_at": "2026-12-04T07:54:50.031Z",
+      "last_pushed_at": "2026-12-04T08:07:32.490Z",
       "language": "python",
-      "lines": 47
+      "lines": 45
     }
   }
 }

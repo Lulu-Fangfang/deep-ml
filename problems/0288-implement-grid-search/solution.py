@@ -26,19 +26,17 @@ def grid_search(X_train: np.ndarray, y_train: np.ndarray,
 
     best_params = None
     best_score = None
+
     for values in product(*candidate_lists):
         params = dict(zip(names, values))
-        
+
         predictions = model_fn(X_train, y_train, X_val, **params)
         score = scoring_fn(y_val, predictions)
 
         if best_score is None or score > best_score:
-            best_params = params
             best_score = score
+            best_params = params
 
-    if best_params is None:
-        raise ValueError("无有效参数")
-    
     return best_params, round(best_score, 4)
 
 
