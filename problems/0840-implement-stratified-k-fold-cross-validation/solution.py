@@ -15,22 +15,23 @@ def stratified_kfold_indices(y, n_splits):
     labels, counts = np.unique(y, return_counts=True)
 
     if not 2 <= n_splits <= counts.min():
-        raise ValueError("n_splits必须至少为2；")
-
-    test_folds = [[] for _ in range(n_splits)]
+        raise ValueError("n_splits 必须至少为2:")
+    
+    test_fold = [[] for _ in range(n_splits)]
 
     for label in labels:
         class_indices = np.flatnonzero(y == label)
         groups = np.array_split(class_indices, n_splits)
         for i , group in enumerate(groups):
-            test_folds[i].extend(group.tolist())
-    
+            test_fold[i].extend(group.tolist())
     result = []
-    for test_indices in test_folds:
+
+    for test_indices in test_fold:
         test_indices.sort()
         test_set = set(test_indices)
 
         train_indices = [i for i in range(y.size) if i not in test_set]
+
         result.append([train_indices, test_indices])
 
     return result
