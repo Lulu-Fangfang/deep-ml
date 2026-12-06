@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**154** solved · 106 problems · 7 labs · 41 math · 0 intuition
+**155** solved · 107 problems · 7 labs · 41 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -86,6 +86,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-09-27 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-02 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Gaussian Random Projection (Johnson-Lindenstrauss)](https://www.deep-ml.com/problems/822) | medium | 2026-10-10 | [solution](problems/0822-gaussian-random-projection-johnson-lindenstrauss) |
+| [Handle Imbalanced Data with SMOTE](https://www.deep-ml.com/problems/357) | medium | 2026-12-06 | [solution](problems/0357-handle-imbalanced-data-with-smote) |
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-12-04 | [solution](problems/0288-implement-grid-search) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-02 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement RBF (Gaussian) Kernel Function](https://www.deep-ml.com/problems/280) | medium | 2026-12-04 | [solution](problems/0280-implement-rbf-gaussian-kernel-function) |
