@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:44:10.275Z",
+  "generated_at": "2026-12-07T08:16:01.451Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1985,6 +1985,19 @@
       "last_pushed_at": "2026-12-07T07:44:12.032Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:812": {
+      "kind": "problem",
+      "id": "812",
+      "title": "Permutation Feature Importance",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/812",
+      "path": "problems/0812-permutation-feature-importance",
+      "first_solved_at": "2026-12-07T08:16:02.654Z",
+      "last_pushed_at": "2026-12-07T08:16:02.654Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
