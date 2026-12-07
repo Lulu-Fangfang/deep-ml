@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:04:58.414Z",
+  "generated_at": "2026-12-07T06:30:15.005Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1946,6 +1946,19 @@
       "last_pushed_at": "2026-12-07T06:05:00.183Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:278": {
+      "kind": "problem",
+      "id": "278",
+      "title": "Implement Precision-Recall Curve",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/278",
+      "path": "problems/0278-implement-precision-recall-curve",
+      "first_solved_at": "2026-12-07T06:30:16.118Z",
+      "last_pushed_at": "2026-12-07T06:30:16.118Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
