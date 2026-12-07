@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:30:15.005Z",
+  "generated_at": "2026-12-07T06:49:00.517Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1956,9 +1956,9 @@
       "url": "https://www.deep-ml.com/problems/278",
       "path": "problems/0278-implement-precision-recall-curve",
       "first_solved_at": "2026-12-07T06:30:16.118Z",
-      "last_pushed_at": "2026-12-07T06:30:16.118Z",
+      "last_pushed_at": "2026-12-07T06:49:01.884Z",
       "language": "python",
-      "lines": 40
+      "lines": 38
     }
   }
 }

@@ -12,12 +12,10 @@ def precision_recall_curve(y_true: list, y_scores: list) -> tuple:
         Tuple of (precisions, recalls, thresholds) where each is a list
     """
     # Your code here
-    thresholds = sorted(set(y_scores), reverse = True)
-
+    thresholds = sorted(set(y_scores), reverse=True)
     actual_positives = sum(label == 1 for label in y_true)
-
     precisions, recalls = [], []
-
+    
     for threshold in thresholds:
         predicted_positives = 0
         true_positives = 0
