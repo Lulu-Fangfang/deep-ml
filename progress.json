@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:16:01.451Z",
+  "generated_at": "2026-12-07T08:16:31.167Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -1995,7 +1995,7 @@
       "url": "https://www.deep-ml.com/problems/812",
       "path": "problems/0812-permutation-feature-importance",
       "first_solved_at": "2026-12-07T08:16:02.654Z",
-      "last_pushed_at": "2026-12-07T08:16:02.654Z",
+      "last_pushed_at": "2026-12-07T08:16:32.750Z",
       "language": "python",
       "lines": 48
     }

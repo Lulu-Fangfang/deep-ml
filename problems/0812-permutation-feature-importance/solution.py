@@ -32,14 +32,14 @@ def permutation_importance(X, y, weights, bias, permutations):
     importances = []
 
     for j , repeats in enumerate(permutations):
-        shuffled_scores = []
+        shuffled_scores = np.array([])
 
         for indices in repeats:
             shuffled_X = X.copy()
             shuffled_X[:, j] = X[indices, j]
 
             predictions = shuffled_X @ weights + bias
-            shuffled_scores.append(r2(predictions))
+            shuffled_scores = np.append(shuffled_scores,r2(predictions))
 
         importance = baseline - sum(shuffled_scores) / len(shuffled_scores)
         importances.append(float(importance))
