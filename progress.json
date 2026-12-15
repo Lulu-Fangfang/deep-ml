@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:00:35.295Z",
+  "generated_at": "2026-12-15T13:11:04.797Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -2059,6 +2059,17 @@
       "path": "math/0027-statistical-inference",
       "first_solved_at": "2026-12-15T11:00:32.665Z",
       "last_pushed_at": "2026-12-15T11:00:32.665Z"
+    },
+    "math:28": {
+      "kind": "math",
+      "id": "28",
+      "title": "Bayesian Methods",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/28",
+      "path": "math/0028-bayesian-methods",
+      "first_solved_at": "2026-12-15T13:11:02.798Z",
+      "last_pushed_at": "2026-12-15T13:11:02.798Z"
     }
   }
 }
