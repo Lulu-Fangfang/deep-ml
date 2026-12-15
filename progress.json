@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:30:58.027Z",
+  "generated_at": "2026-12-15T13:46:43.249Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -2094,6 +2094,19 @@
       "last_pushed_at": "2026-12-15T13:30:55.554Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:307": {
+      "kind": "problem",
+      "id": "307",
+      "title": "Implement Bagging Classifier from Scratch",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/307",
+      "path": "problems/0307-implement-bagging-classifier-from-scratch",
+      "first_solved_at": "2026-12-15T13:46:41.422Z",
+      "last_pushed_at": "2026-12-15T13:46:41.422Z",
+      "language": "python",
+      "lines": 67
     }
   }
 }
