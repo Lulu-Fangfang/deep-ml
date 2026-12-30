@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:21:14.864Z",
+  "generated_at": "2026-12-30T08:01:12.793Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -2133,6 +2133,19 @@
       "last_pushed_at": "2026-12-30T07:21:13.892Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:343": {
+      "kind": "problem",
+      "id": "343",
+      "title": "Implement Random Forest Feature Importance",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/343",
+      "path": "problems/0343-implement-random-forest-feature-importance",
+      "first_solved_at": "2026-12-30T08:01:11.776Z",
+      "last_pushed_at": "2026-12-30T08:01:11.776Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
