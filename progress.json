@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:30:34.597Z",
+  "generated_at": "2026-12-30T10:13:01.025Z",
   "items": {
     "problem:328": {
       "kind": "problem",
@@ -2172,6 +2172,19 @@
       "last_pushed_at": "2026-12-30T09:30:33.124Z",
       "language": "python",
       "lines": 64
+    },
+    "problem:362": {
+      "kind": "problem",
+      "id": "362",
+      "title": "Implement K-Means++ Initialization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/362",
+      "path": "problems/0362-implement-k-means-initialization",
+      "first_solved_at": "2026-12-30T10:12:59.770Z",
+      "last_pushed_at": "2026-12-30T10:12:59.770Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }
