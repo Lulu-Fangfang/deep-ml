@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**170** solved · 115 problems · 10 labs · 45 math · 0 intuition
+**171** solved · 116 problems · 10 labs · 45 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -90,6 +90,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gaussian Naive Bayes Classifier](https://www.deep-ml.com/problems/261) | medium | 2026-12-02 | [solution](problems/0261-gaussian-naive-bayes-classifier) |
 | [Gaussian Random Projection (Johnson-Lindenstrauss)](https://www.deep-ml.com/problems/822) | medium | 2026-10-10 | [solution](problems/0822-gaussian-random-projection-johnson-lindenstrauss) |
 | [Handle Imbalanced Data with SMOTE](https://www.deep-ml.com/problems/357) | medium | 2026-12-06 | [solution](problems/0357-handle-imbalanced-data-with-smote) |
+| [Implement Gradient Boosting Regressor Step](https://www.deep-ml.com/problems/344) | medium | 2026-12-30 | [solution](problems/0344-implement-gradient-boosting-regressor-step) |
 | [Implement Grid Search](https://www.deep-ml.com/problems/288) | medium | 2026-12-04 | [solution](problems/0288-implement-grid-search) |
 | [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-02 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [Implement Precision-Recall Curve](https://www.deep-ml.com/problems/278) | medium | 2026-12-07 | [solution](problems/0278-implement-precision-recall-curve) |
